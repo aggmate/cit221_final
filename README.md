@@ -1,6 +1,6 @@
 This is all the code necessary for a functioning network visibility appliance. It is Python-based, runs on Linux Mint, and is intended to be deployed in a data center setting from a mini PC.
 
-This appliance runs as a pipeline: capture → decode → store → analyze → display. It is designed to sit on a SPAN/mirror port of a managed switch and give operators full visibility into data center traffic without inline deployment.
+This appliance runs as a pipeline: capture -> decode -> store -> analyze -> display. It is designed to sit on a SPAN/mirror port of a managed switch and give operators full visibility into data center traffic without inline deployment.
 
 Requirements
 
