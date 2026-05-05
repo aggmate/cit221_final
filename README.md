@@ -34,10 +34,10 @@ Protocol identification uses port-based heuristics (80=HTTP, 443=HTTPS, 22=SSH, 
 Automatic Analytics
 Aggregation queries run against the SQLite database using pandas and sqlite3 on a configurable interval:
 
-Top talkers — hosts ranked by byte count and packet count over a sliding window
-Top ports/protocols — service distribution across the capture period
-Session trends — TCP connection rate over time, derived from SYN packet frequency
-Anomaly flags — port scan detection (single src → many dst ports), protocol misuse (e.g., SSH traffic on port 80), ICMP flood, and abnormal DNS failure rates
+Top talkers - hosts ranked by byte count and packet count over a sliding window
+Top ports/protocols - service distribution across the capture period
+Session trends - TCP connection rate over time, derived from SYN packet frequency
+Anomaly flags - port scan detection (single src → many dst ports), protocol misuse (e.g., SSH traffic on port 80), ICMP flood, and abnormal DNS failure rates
 
 Display & Operator Interface
 A Flask app serves a local web dashboard accessible over the LAN:
